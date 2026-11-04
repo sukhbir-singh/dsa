@@ -1,8 +1,11 @@
 import java.util.*;
 
 // used simple BFS to solve this. Carried distance along with position in queue. Other way could be to take 2d array for keeping distance values of different positions.
-// Optimization could be using Dijkstra's algorithm -> that is, priority queue with storing (distance, point) as entries.
+
+// Dijkstra also works using a min-heap of (distance, point), but takes O(n^2 log n) time.
+// BFS is preferable here: all moves have equal cost, so it finds the shortest path in O(n^2) time.
 class Solution {
+    // insted of 2 records, easier is to take one with x, y, dist
     private record Pos(int x, int y){};
     private record Item(Pos p, int dist){};
 

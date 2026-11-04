@@ -52,6 +52,7 @@ class DisjointSet {
     }
 }
 
+// here i assigned index number of stone as number in disjoint set
 class Solution {
     public int removeStones(int[][] stones) {
         int n = stones.length;

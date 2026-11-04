@@ -162,3 +162,9 @@ private Map<int[], List<int[]>> graph;
 - Useful shortcut in many questions
 long modValue = (long) 1e9 + 7;
 
+- useful util method.
+public int hashCode() {
+    return java.util.Objects.hash(r, c);
+}
+
+

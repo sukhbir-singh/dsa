@@ -1,3 +1,5 @@
+// other solution could be using integer level and skipping append when level = 0
+// another solution is using stack and only append when stack is non-empty
 class Solution {
     public String removeOuterParentheses(String s) {
         StringBuilder sb = new StringBuilder();

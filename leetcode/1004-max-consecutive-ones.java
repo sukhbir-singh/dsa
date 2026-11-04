@@ -1,3 +1,4 @@
+// This problem is equivalent to finding the longest subarray with at most k zeroes.
 class Solution {
     public int longestOnes(int[] nums, int k) {
         int l = 0, r = 0, curLen = 0, maxLen = 0;

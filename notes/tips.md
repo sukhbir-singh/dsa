@@ -483,3 +483,18 @@ Now, use nested loop to check all i which is less then j. if num[i] < num[j], th
 
 - Remember: In Dijkstra's implementation, you will add to the priority queue again only when new distance is smaller than existing distance to that node.
 
+- In DSU, to avoid confusion Please name the top most element of group as root and not parent. Parent refers to immediate parent of a particular node.
+
+- Sometimes TreeMap could be better choice because it stores map in sorted order by keys.
+
+- Useful trick for DP question - this also gives hint that DP can be applied. The basic idea is that all subarray are just subarrays ending at each position of an array.
+All subarrays in an array = all subarrays ending at index 0 + all subarrays ending at index 1 + .... + all subarrays ending at index i-1
+
+- In DP question, if you can find the recurrence relation then everything else is relatively easy.
+
+- Note: Very important observation - in sliding window for calculating number of subarrays. Whenever you move right pointer towards right side, you will add (r-l+1) to total count, which means that you are adding this many new subarrays to the answer after including rth position integer.
+
+- Very Important Note: When you have to find shortest distance from source to destination in a grid or in graph and all paths have same weight then better method is to use BFS, otherwise Dijkstra is useful when movement costs varies, i.e. when edges have different weights.
+
+
+

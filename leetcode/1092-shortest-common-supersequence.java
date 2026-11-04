@@ -1,4 +1,6 @@
 import java.util.*;
+
+// building supersequence is little tough
 class Solution {
     public String shortestCommonSupersequence(String str1, String str2) {
         int l1 = str1.length(), l2 = str2.length();

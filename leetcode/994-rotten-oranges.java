@@ -1,4 +1,8 @@
 import java.util.*;
+
+// prefer record instead of custom class, less code and more easy to explain
+// In 2D array, use matrix for visited instead of set.
+// also for adjacents use directions array
 class Solution {
     // basically we have to calculate maximum distance of fresh orange from a rotten orange
     // multi source BFS

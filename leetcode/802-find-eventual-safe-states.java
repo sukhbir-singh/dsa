@@ -1,4 +1,7 @@
 import java.util.*;
+
+// The problem is reduced to finding the nodes that do not have any paths that lead to a cycle.
+// Important observation - why we are reversing the graph for kahn's algo
 class Solution {
     public List<Integer> eventualSafeNodes(int[][] graph) {
         // create reverse graph for detecting cycles using kahn's algorithm

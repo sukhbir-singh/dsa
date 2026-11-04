@@ -1,4 +1,6 @@
 import java.util.*;
+
+// solution similiar to longest subsequence array
 class Solution {
     public int longestStrChain(String[] words) {
         int n = words.length;

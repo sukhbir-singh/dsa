@@ -43,3 +43,38 @@ class Solution {
         return node;
     }
 }
+
+// Binary-search each subtree boundary: O(n log n) worst-case time, O(h) space.
+// Interesting - why we would be able to apply binary search on this is because remaining values are either less than current root or larger than current root. Its like W W W W R R R R R R R pattern and we have to find first R
+// [8, 5, 1, 7, 10, 12]
+//           ↑   ↑
+//         right left
+class Solution2 {
+    public TreeNode bstFromPreorder(int[] preorder) {
+        return recursion(preorder, 0, preorder.length - 1);
+    }
+
+    private TreeNode recursion(int[] preorder, int start, int end) {
+        if (start > end) {
+            return null;
+        }
+
+        TreeNode node = new TreeNode(preorder[start]);
+        int left = start + 1;
+        int right = end;
+
+        // When it finishes, left = right + 1
+        while (left <= right) {
+            int mid = left + (right - left) / 2;
+            if (preorder[mid] > node.val) {
+                right = mid - 1;
+            } else {
+                left = mid + 1;
+            }
+        }
+
+        node.left = recursion(preorder, start + 1, left - 1);
+        node.right = recursion(preorder, left, end);
+        return node;
+    }
+}

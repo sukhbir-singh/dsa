@@ -1,3 +1,5 @@
+// one improvement can be done, ceil can be used for simplifying calculations.
+// hrs += (int) Math.ceil((double) p / speed); 
 class Solution {
     public int minEatingSpeed(int[] piles, int h) {
         int left = 1, right = findMax(piles);

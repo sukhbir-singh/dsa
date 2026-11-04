@@ -76,4 +76,22 @@ private ListNode reverseList(ListNode head) {
 
 >> Hint: Proper prefix which is also a suffix => LPS array in KMP algorithm
 
+# Kahn's Algorithm: Original vs. Reversed Graph
+
+- Standard Kahn's does NOT reverse the graph: repeatedly remove indegree-0 nodes and decrement their outgoing neighbors' indegrees.
+- If fewer than N nodes are processed, a cycle exists.
+- Remaining nodes are on a cycle OR reachable FROM a cycle, not necessarily on a cycle themselves. (V.Important)
+
+1. Standard Graph (No Reversal)
+
+• What it finds: Nodes inside the cycle PLUS any dead-end nodes downstream that are reachable by the cycle.
+• Why: In a standard graph, if a cycle exists, the nodes inside the cycle never reach an in-degree of 0. Because they are never processed, they never decrement the in-degree of the nodes after them. Thus, everything downstream gets "stuck" and is flagged as part of the cycle group.
+
+2. Reversed Graph
+
+• When you need it: When you want to find only the exact nodes forming the loops, discarding any downstream dead-ends.
+
+Remember: Normal Kahn's peels from SOURCES; reversed Kahn's peels from TERMINALS.
+Time: O(N + E). Extra space with reverse adjacency: O(N + E).
+
 
