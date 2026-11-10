@@ -17,7 +17,7 @@ class Solution {
             graph[to][from] = wt;
         }
 
-        for (int i=0; i<n; i++) {
+        for (int i=0; i<n; i++) {// through this node
             for (int j=0; j<n; j++) {
                 for (int k=0; k<n; k++) {
                     if (graph[j][i] == Integer.MAX_VALUE || graph[i][k] == Integer.MAX_VALUE) {

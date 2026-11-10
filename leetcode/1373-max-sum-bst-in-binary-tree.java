@@ -13,6 +13,9 @@
  *     }
  * }
  */
+// implementation is good
+// Alternative: validate every rooted subtree as a BST and compute its sum separately,
+// taking O(n^2) time in the worst case; this bottom-up postorder approach takes O(n).
 class Solution {
     private int maxSum;
 

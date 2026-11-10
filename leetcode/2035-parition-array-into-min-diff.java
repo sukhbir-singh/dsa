@@ -1,6 +1,7 @@
 import java.util.*;
 // Meet in the middle algorithm
 // This reduced complexity from O(2^2n) to O(n*2^n)
+// Each half has n elements and 2^n subset sums; sorting the size-grouped sums costs O(2^n * log(2^n)) = O(n*2^n).
 class Solution {
     public int minimumDifference(int[] nums) {
         int n = nums.length / 2;
@@ -49,6 +50,13 @@ class Solution {
     private void findSubsets(int[] nums, int index, int end, int count, int sum, Map<Integer, List<Integer>> map) {
         if (index == end) {
             map.computeIfAbsent(count, k -> new ArrayList<>()).add(sum);
+
+            // OR 
+            // if (!map.containsKey(count)) {
+            //     map.put(count, new ArrayList<>());
+            // }
+            // map.get(count).add(sum);
+
             return;
         }
 
@@ -86,6 +94,7 @@ class Solution2 {
         return minDiff;
     }
 
+    // pick - not pick way to find all subsets
     private void findSubsets(int[] nums, int index, int sum, Set<Pair> st, List<Integer> list) {
         Pair p = new Pair(index, sum);
         if (st.contains(p)) {

@@ -2,7 +2,8 @@ import java.util.*;
 
 // naming could be improved
 // learning: for calculating number of ways, you have to add ways from different paths
-// one more important learning in this question is that you cannot take just one variable to count total ways for final node. You have to count ways for each node because then only, you can add those ways to reach final node.
+// one more important learning in this question is that you cannot take just one variable to count total ways 
+// for final node. You have to count ways for each node because then only, you can add those ways to reach final node.
 class Solution {
     private record Entry(long dist, int dest){};
     private int MOD = 1000_000_007;

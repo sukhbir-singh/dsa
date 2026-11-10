@@ -1,5 +1,25 @@
 import java.util.*;
 
+/*
+ * Flight Discount
+ *
+ * Given n cities numbered 0 to n - 1 and directed flights, find the minimum
+ * total cost to travel from src to dst. Each flights[i] = {u, v, price}
+ * represents a flight from u to v with a non-negative integer ticket price.
+ *
+ * You have one discount coupon that can be used on at most one flight
+ * during the journey. It reduces that flight's price to floor(price / 2).
+ * All other flights are paid at full price.
+ *
+ * Return the minimum total cost, or -1 if dst cannot be reached from src.
+ * If src equals dst, the cost is 0.
+ *
+ * Example:
+ * n = 4, flights = {{0, 1, 100}, {1, 2, 500}, {2, 3, 100}, {0, 3, 500}},
+ * src = 0, dst = 3
+ * Output: 250
+ * Take the direct flight 0 -> 3 and apply the coupon: 500 / 2 = 250.
+ */
 class FlightDiscount {
 
     // Helper class to represent the edges (flights)

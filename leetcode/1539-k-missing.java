@@ -13,7 +13,7 @@ class Solution {
             }
         }
 
-        // right side of pos will have to missing answer
+        // right side of pos will have the missing answer
         // totalMiss = arr[] - (pos + 1)
 
         if (pos == -1) {

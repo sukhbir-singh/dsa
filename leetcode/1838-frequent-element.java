@@ -1,5 +1,11 @@
 import java.util.Arrays;
 
+// leetcode explanation is good
+// thought process is important like how did you come up with sliding window approach for solving this problem
+// Now that nums is sorted, consider the first element to the left of target as smaller. As smaller is the 
+// closest element to target, we want to increment it to equal target. This will cost us target - smaller 
+// operations. Now, consider the next element to the left as smaller2. Now this is the element closest to target, 
+// so we increment it using target - smaller2 operations. We continue this process until we run out of operations.
 class Solution {
     public int maxFrequency(int[] nums, int k) {
         Arrays.sort(nums);
@@ -23,5 +29,29 @@ class Solution {
             r++;
         }
         return maxLen;
+    }
+}
+
+// another way of implementing it
+class Solution2 {
+    public int maxFrequency(int[] nums, int k) {
+        Arrays.sort(nums);
+        int left = 0;
+        int ans = 0;
+        long curr = 0;
+        
+        for (int right = 0; right < nums.length; right++) {
+            long target = nums[right];
+            curr += target;
+            
+            while ((right - left + 1) * target - curr > k) {
+                curr -= nums[left];
+                left++;
+            }
+            
+            ans = Math.max(ans, right - left + 1);
+        }
+        
+        return ans;
     }
 }

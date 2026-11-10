@@ -496,5 +496,16 @@ All subarrays in an array = all subarrays ending at index 0 + all subarrays endi
 
 - Very Important Note: When you have to find shortest distance from source to destination in a grid or in graph and all paths have same weight then better method is to use BFS, otherwise Dijkstra is useful when movement costs varies, i.e. when edges have different weights.
 
+- Good variables names for graph question: 
+State (entry in priority queue or queue), Edge (adding entires in graph i.e. vertix + distance), graph (adj list)
+
+- In sliding window based implementation, it is very very difficult to find number of subarrays having exact k odds as an example. So you always should think about <= k and <= k-1 solution difference based implementation. It helps in lots of sliding window question.
+
+- In floyd warshall algorithm, 3 nested loop is used and outer most loop is the node through which we are passed all paths.
+
+- Must ensure good variable names. long variabels names are better than 1 or 2 character names.
+
+- Meet in the middle algorithm: given two sets A and B, you have to pick total n elements then you will try all combinations like picking 0 from A and n from B, then 1 from A and n-1 from B, and so on. After all these combination trials you will find the best answer possible.
+
 
 

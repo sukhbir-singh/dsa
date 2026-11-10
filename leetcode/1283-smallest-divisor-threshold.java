@@ -1,3 +1,5 @@
+// for each divisor, we iterate on the whole nums array to find the division result sum, which takes O(N) time.
+// Thus, for logM divisors, overall it takes O(N⋅logM) time.
 class Solution {
     public int smallestDivisor(int[] nums, int threshold) {
         int left = 1, right = findMax(nums);
