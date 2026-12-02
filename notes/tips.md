@@ -507,5 +507,5 @@ State (entry in priority queue or queue), Edge (adding entires in graph i.e. ver
 
 - Meet in the middle algorithm: given two sets A and B, you have to pick total n elements then you will try all combinations like picking 0 from A and n from B, then 1 from A and n-1 from B, and so on. After all these combination trials you will find the best answer possible.
 
-
+- Realization: Finding and understanding brute force leads to the solution.
 

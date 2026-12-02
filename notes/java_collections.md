@@ -355,3 +355,21 @@ word1.startsWith(word2)
 // How to create clone of array, here n = size of array
 int[] temp = Arrays.copyOf(dist, n);
 
+## Useful
+
+This returns integer like 0, positive or negative showing comparision value of i and j. This is useful in comparator methods.
+Integer.compare(i, j);
+
+
+# TreeMap
+Quite Useful Data Structure
+
+In Java, TreeMap (java.util.TreeMap) is used to store unique key-value pairs in sorted key order using a self-balancing Red-Black tree. It guarantees O(log n) time complexity for put(), get(), remove(), and containsKey() operations
+
+TreeMap mostly gets used for these methods -
+Nearest-key lookups: Finds closest matches using floorKey(), ceilingKey(), lowerKey(), higherKey(), firstEntry(), and lastEntry().
+
+- Remember: You should get hint when in question, you are asked to find ceiling key (just greater than or equal key) or floor key (just smaller or equal key). In these cases, utility methods of TreeMap are very useful.
+
+
+
